@@ -1,0 +1,759 @@
+# Scarf Industry Technical Glossary
+## A Practitioner's Reference for Textile Sourcing, Manufacturing & Quality Control
+
+> **Scope:** This glossary covers technical terminology used across the scarf and knitwear supply chain — from raw fibre to finished goods, QC inspection to export compliance. Entries are written for sourcing managers, product developers, QC engineers, and compliance teams working with China-based manufacturers.
+>
+> **Version:** 2.0 | **Last updated:** April 2026
+>
+> **How to use:** Each entry includes the term, its Chinese equivalent (where applicable), a technical definition, and — where relevant — the governing standard or practical implication for B2B sourcing.
+
+---
+
+## Table of Contents
+
+1. [Fibre & Raw Materials](#1-fibre--raw-materials)
+2. [Yarn Engineering](#2-yarn-engineering)
+3. [Fabric Construction & Structure](#3-fabric-construction--structure)
+4. [Performance Testing Standards](#4-performance-testing-standards)
+5. [Finishing Processes](#5-finishing-processes)
+6. [Printing, Embroidery & Decoration](#6-printing-embroidery--decoration)
+7. [Quality Control & Inspection](#7-quality-control--inspection)
+8. [Certifications & Compliance](#8-certifications--compliance)
+9. [Dimensions, Tolerances & Specifications](#9-dimensions-tolerances--specifications)
+10. [Trade Terms & Commercial Operations](#10-trade-terms--commercial-operations)
+11. [EU Regulatory Framework (2026)](#11-eu-regulatory-framework-2026)
+12. [Sourcing Risk & Due Diligence](#12-sourcing-risk--due-diligence)
+
+---
+
+## 1. Fibre & Raw Materials
+
+**Cashmere** (羊绒)
+Fine undercoat fibre from cashmere goats (*Capra hircus*), primarily sourced from Inner Mongolia, Mongolia, and Iran. Commercially viable fibre measures 14–16 microns in diameter; anything above 19 microns is typically not traded as cashmere. Grade A Inner Mongolia cashmere (washed) averages 14.8μm per IWTO 2025 statistics. Key fraud risk: blending with fine wool or yak down — verify with ISO 1833 quantitative fibre analysis or IWTO-8 fibre identification test.
+
+> **Sourcing note:** Cashmere scarf demand on B2B platforms showed 77.92% QoQ growth in early 2026. Price benchmarks: 100% Grade A cashmere scarves run $18–$40+ FOB at 100–200 pcs per colour. Any consistent FOB price below $8/pcs should trigger fibre content verification.
+
+---
+
+**Wool** (羊毛)
+Protein fibre from sheep. Commercially traded grades include:
+- **Merino** (美利奴): 18–22μm; premium fleece with minimal itch; primary sourcing from Australia and New Zealand
+- **Lambswool** (羔羊毛): first shearing of young sheep; 20–25μm; softer than standard wool
+- **Standard wool**: 24–30μm; used in mid-range and blended products
+
+> **Standard:** Fibre fineness measured per IWTO-12 (projection microscope) or IWTO-47 (laser scanning). Certificates of fibre measurement (CFM) should accompany any premium wool claim.
+
+---
+
+**Mulberry Silk** (桑蚕丝)
+Continuous filament from the cocoons of *Bombyx mori* silkworms fed on mulberry leaves. Distinguished from Tussah (wild silk) by its consistent lustre and uniformity. Traded by momme weight (mm): 8mm = lightweight, sheer; 14mm = mid-weight, standard scarves; 19mm+ = heavyweight, structured pieces. Zhejiang province accounts for the majority of Chinese mulberry silk processing.
+
+> **Testing:** Burn test (controlled char, smell of burning hair, crushable ash) provides initial identification; confirm with ISO 1833 chemical dissolution for blends.
+
+---
+
+**Acrylic** (腈纶)
+Synthetic fibre from polyacrylonitrile. Primary function in scarves: cost-effective cashmere simulation. Key parameters: fibre count (typically 1.5–3 denier for scarf applications), crimp level (affects bulk and hand feel), and surface treatment (affects pilling tendency). Unlike cashmere, acrylic supply chains are well-documented and fibre content is easily verifiable — making it paradoxically easier to produce a compliant DPP data set than for natural fibres.
+
+> **Misconception:** Acrylic is often assumed to be low-quality by default. High-grade microfibre acrylic (0.9–1.2 denier) with proper anti-pilling finishing achieves Grade 4 ISO 12945-2 pilling resistance — comparable to merino wool.
+
+---
+
+**Polyester** (聚酯纤维)
+PET-based synthetic fibre. In scarves, used primarily in: (1) woven printed scarves where sublimation printing requires 100% polyester; (2) performance blends for moisture management; (3) recycled content (rPET) products for sustainability positioning. Note: antimony-free polyester is an emerging procurement requirement in EU markets, driven by REACH Annex XVII restrictions on antimony trioxide.
+
+---
+
+**Modal** (莫代尔)
+Cellulosic regenerated fibre produced from beech wood pulp via wet spinning. Higher moisture regain than cotton (11–13% vs 7–9%) and noticeably smoother hand feel. Positioned between viscose (lower performance) and Tencel/Lyocell (higher performance). Often used in lightweight scarves targeting spring/summer or sensitive-skin markets.
+
+---
+
+**rPET / Recycled Polyester** (再生聚酯)
+Polyethylene terephthalate mechanically or chemically recycled from post-consumer sources (primarily plastic bottles or post-consumer textile waste). GRS (Global Recycled Standard) certification required for any verified recycled content claim. Note: most rPET in current supply chains derives from bottle recycling, not textile-to-textile recycling — a distinction increasingly flagged by EU buyers under ESPR traceability requirements.
+
+---
+
+**Pashmina** (帕什米纳)
+Originally referred to fine cashmere from the Changthangi goat of the Kashmir/Ladakh region, handwoven in Kashmir. The term is now commercially misused to describe any soft shawl-type product. Legally, "pashmina" is not a protected fibre designation in most markets. Verify actual fibre content (cashmere, wool, or blend) via ISO 1833 — do not accept "pashmina" as a fibre specification.
+
+---
+
+## 2. Yarn Engineering
+
+**Yarn Count** (纱支)
+A numerical expression of yarn linear density. Multiple systems are in use simultaneously:
+
+| System | Name | Formula | Finer = |
+|--------|------|---------|---------|
+| Nm (Metric Number) | 公制支数 | Length(m) / Weight(g) | Higher number |
+| Ne (English Cotton Count) | 英制支数 | 840yd hanks / lb | Higher number |
+| Tex | 特克斯 | g per 1000m | Lower number |
+| Denier (Dtex) | 旦尼尔 | g per 9000m | Lower number |
+
+> **Conversion (approximate):** Nm × Ne = 1.7; Tex = 1000/Nm; Denier = 9000/Nm.
+>
+> **Sourcing implication:** A scarf specified as "Nm 2/28" means two-ply, 28 metric count per ply. Failing to specify ply in addition to count is a common tech pack error that causes supplier misinterpretation.
+
+---
+
+**Twist** (捻度)
+The number of turns per unit length in a yarn (TPM = turns per metre; TPI = turns per inch). Direction: S-twist (left) or Z-twist (right). Higher twist → more compact yarn, better pilling resistance, less bulk. Lower twist → softer hand feel, more loft, higher pilling risk.
+
+> **Practical note:** For premium cashmere scarves, low-twist yarn (TPI 3–5 for chunky knits) maximises softness but requires anti-pilling finishing to compensate. For everyday wool blends, moderate twist (TPI 10–14) provides the better durability/softness balance without additional finishing cost.
+
+---
+
+**Ply** (股)
+Number of single yarns twisted together to form a multi-ply yarn. 2-ply is standard for most scarf yarns; 4-ply or higher is used for chunky cable-knit products. Ply count affects yarn diameter, pilling resistance, and — importantly — the clarity of jacquard pattern definition at smaller gauge.
+
+---
+
+**Fancy Yarn** (花式纱)
+Umbrella term for yarns with deliberate structural variation, including: boucle (loops), chenille (velvet-like pile), slub (deliberate thick/thin variation), marl/twisted (two-tone twist), and metallic (lurex core or wrap). Each type has specific knitting machine requirements and potential quality risks (loop snag, pile loss, slub inconsistency) that should be addressed in the tech pack.
+
+---
+
+**Moisture Regain** (回潮率)
+The percentage of moisture a completely dry fibre absorbs from the atmosphere under standard conditions (65% RH, 20°C). Critical for storage, packaging, and comfort performance:
+
+| Fibre | Moisture Regain (%) |
+|-------|---------------------|
+| Wool / Cashmere | 15–17% |
+| Silk | 11% |
+| Cotton | 7–9% |
+| Modal | 11–13% |
+| Polyester | 0.4% |
+| Acrylic | 1–2% |
+
+> **Practical implication:** High moisture-regain fibres (wool, cashmere) are more susceptible to mould in storage and shipment. Humidity control in packaging (silica gel sachets) and container moisture monitoring are particularly important for natural-fibre scarf shipments from Chinese ports during summer and typhoon season.
+
+---
+
+## 3. Fabric Construction & Structure
+
+**Knitting vs Weaving** (针织 vs 梭织)
+Fundamental distinction in scarf construction:
+
+| Parameter | Knitted | Woven |
+|-----------|---------|-------|
+| Loop structure | Interlocked loops | Interlaced warp/weft |
+| Stretch | Inherent in both directions | Minimal (on-grain); some on bias |
+| Common scarf types | Chunky winter scarves, infinity scarves | Silk scarves, lightweight wovens, jacquards |
+| Edge finishing | Selvedge or bind-off row | Hemming, fringe knotting, hand-rolled |
+| Main quality risk | Pilling, dropped stitches, tension variation | Weft density variation, colour register in jacquard |
+
+---
+
+**Knitting Gauge** (机号)
+The number of needles per unit width of a knitting machine bed. Expressed in "gauge" (gg). Lower gauge = fewer needles = coarser knit:
+
+| Gauge | Typical Application | Yarn Count Range |
+|-------|--------------------|--------------------|
+| 3gg | Chunky cable scarves | Nm 1–3 |
+| 5–7gg | Ribbed winter scarves | Nm 4–8 |
+| 10–12gg | Mid-gauge flat knits | Nm 10–18 |
+| 14–16gg | Fine knits, lightweight scarves | Nm 20–32 |
+| 18gg | Ultrafine scarves | Nm 28–48 |
+
+> **Sourcing note:** Not all factories have a full range of gauges. Verify available machinery before finalising a spec, particularly for orders below 14gg or above 14gg — many standard facilities run 7–12gg and lack both extremes.
+
+---
+
+**Jacquard** (提花)
+A patterned weave or knit produced by a Jacquard mechanism, where individual needles (knitting) or heddles (weaving) are controlled independently to create complex patterns. Subtypes relevant to scarves:
+- **Electronic/digital Jacquard:** pattern programmed via software; allows rapid design iteration with no mechanical re-threading
+- **Reversible/double-faced Jacquard:** produces two distinct faces (different colour or pattern on each side); most technically demanding type; used in premium A/W products
+- **Intarsia:** separate yarns for each colour block, no yarn floats on reverse; cleaner reverse face than standard jacquard float; higher cost per unit
+
+> **Quality risk:** Colour register consistency across a bulk run. Specify delta E (ΔE) tolerance (≤1.0 per face between lots) and request spectrophotometer colour measurement certificate per lot.
+
+---
+
+**Woven Structures** (梭织组织)
+Primary weave constructions used in scarf production:
+- **Plain weave (平纹):** simplest interlacing; maximum thread interlacement; moderate durability; used in cotton and lightweight silk scarves
+- **Twill (斜纹):** diagonal weave lines; more drapeable than plain; better wrinkle recovery; used in wool and polyester
+- **Satin (缎纹):** long floats on face; maximum surface lustre; snag risk; primarily used in silk and polyester dress scarves
+
+---
+
+**Weaving Density** (经纬密度)
+- **EPI (Ends Per Inch):** warp thread count per inch; affects fabric weight and stability
+- **PPI (Picks Per Inch):** weft thread count per inch; affects drape and texture
+- **Typical specifications:** lightweight silk scarves 80–110 EPI × 60–80 PPI; heavier wool wovens 60–80 EPI × 50–70 PPI
+
+> **Inspection point:** Weft density variation across the width of a scarf (bow defect) affects pattern alignment and flatness. Specify maximum bow tolerance (typically ≤3%) in the QC brief.
+
+---
+
+**Fringe / Tassel** (流苏)
+Decorative yarn ends at scarf terminations. Construction methods and associated quality risks:
+
+| Method | Description | Quality Risk |
+|--------|-------------|--------------|
+| Machine-cut warp fringe | Warp threads left unbound and cut | Uneven length, yarn pullout |
+| Hand-knotted fringe | Individual threads knotted at base | Inconsistency across pieces |
+| Sewn-on tassel | Separately made tassels attached | Attachment durability (pull test) |
+| Twisted fringe | Warp ends twisted and knotted | Untwisting under wear |
+
+> **Testing:** ASTM D751 or equivalent pull-out force test for sewn-on tassels. Minimum specification: 8N pull force without detachment.
+
+---
+
+## 4. Performance Testing Standards
+
+**Pilling Resistance** (起球性)
+The tendency of fibre loops to form small balls on a fabric surface due to friction. Test methods and their equivalences:
+
+| Standard | Method | Notes |
+|----------|--------|-------|
+| ISO 12945-2:2020 | Modified Martindale | Current EU preferred method; 2000 cycles standard for scarves |
+| ISO 12945-1 | Pilling Box | Less used; primarily for woollen knitwear |
+| ASTM D3512 | Random Tumble | US standard; results not directly equivalent to ISO |
+| GB/T 4802.2 | Modified Martindale (CN) | Chinese standard; aligned with ISO 12945-2 |
+
+Pilling grade scale: **1 (severe pilling) → 5 (no pilling)**. Typical commercial specifications: Grade ≥3 for entry-level products; Grade ≥4 for mid-premium; Grade ≥4.5 for premium cashmere.
+
+> **Data note:** Per IWTO 2025 statistics, average global premium cashmere fineness has declined to 14.8μm (from 15.5μm previously), partly explaining improved pilling performance in premium cashmere scarves — finer fibre with appropriate low-twist construction and light milling produces consistently Grade 3–4 results without additional chemical anti-pilling treatment.
+
+---
+
+**Colour Fastness** (色牢度)
+Resistance of colour to various degradation agents. Reported on scale 1 (very poor) to 5 (excellent). ISO test suite for scarves:
+
+| Test | Standard | Minimum Acceptable (EU market) |
+|------|----------|--------------------------------|
+| Rubbing (dry) | ISO 105-X12 | Grade 4 |
+| Rubbing (wet) | ISO 105-X12 | Grade 3–4 |
+| Washing | ISO 105-C06 | Grade 4 |
+| Light (xenon) | ISO 105-B02 | Grade 4 (min Grade 3 acceptable) |
+| Perspiration | ISO 105-E04 | Grade 4 |
+| Saliva (children's products) | EN 71-3 | Not specified in grade; substance migration limits apply |
+
+> **Critical for dark colours:** Navy, black, and deep burgundy scarves frequently fail rubbing fastness (wet) below Grade 3 due to dye saturation. Request colour-specific fastness test results, not aggregate reports covering only light or mid-tones.
+
+---
+
+**Dimensional Stability / Shrinkage** (缩水率 / 尺寸稳定性)
+Change in dimensions following laundering. Key standards:
+
+| Standard | Conditions | Notes |
+|----------|------------|-------|
+| ISO 6330 | Domestic washing procedures; multiple temperature programmes | EU standard; specify programme (2A, 3A etc.) in spec sheet |
+| AATCC 135 | US washing and drying conditions | US market standard |
+| GB/T 8629 | Chinese equivalent of ISO 6330 | Required for domestic Chinese market compliance |
+
+Acceptable limits for scarves: **≤3% warp; ≤3% weft** for most applications. Cashmere and wool scarves with care label specifying hand wash or dry clean only are exempt from machine wash testing, but should still be tested to verify label claims.
+
+---
+
+**Thermal Conductivity** (导热系数)
+Rate at which a material transmits heat. Lower λ = better insulation. Relevant benchmarks for scarf fibre selection:
+
+| Fibre | λ (W/m·K) | Relative Warmth |
+|-------|-----------|-----------------|
+| Cashmere | ~0.045 | Highest |
+| Merino Wool | ~0.048 | Very High |
+| Standard Wool | ~0.052 | High |
+| Silk-Wool Blend (30/70) | ~0.047–0.050 | High |
+| Acrylic | ~0.060 | Medium |
+| Cotton | ~0.071 | Lower |
+| Polyester | ~0.060 | Medium |
+
+> **Note:** These are bulk fibre values. Actual scarf thermal performance is significantly influenced by fabric weight (GSM), knit structure, and air trapped within the structure — a low-gauge chunky acrylic scarf may outperform a fine-knit cashmere shawl in functional warmth.
+
+---
+
+**Abrasion Resistance** (耐磨性)
+Resistance to surface deterioration from friction. Test methods:
+
+| Method | Standard | Application |
+|--------|----------|-------------|
+| Martindale | ISO 12947 | Flat abrasion; standard for woven scarves |
+| Wyzenbeek | ASTM D4157 | Common in US market; different motion to Martindale |
+| Taber | ASTM D3884 | Rotary abrasion; less used for scarves |
+
+Results expressed as cycles to endpoint (hole, thread break, or specified appearance change). Typical scarf specification: 2,000+ Martindale cycles to no hole, Grade 3+ appearance.
+
+---
+
+## 5. Finishing Processes
+
+**Anti-Pilling Finishing** (防起球整理)
+Two primary approaches:
+
+1. **Mechanical (机械法):** Singeing (burning surface fibres), cropping/shearing (cutting projecting fibres). Creates a clean surface but removes some material and may affect hand feel.
+2. **Chemical (化学法):** Enzyme treatment (cellulase for cotton/viscose; protease for wool) biopolishes the surface, removing weak protruding fibres. More gentle than mechanical methods; compatible with luxury natural fibre products.
+
+> **Specification note:** Anti-pilling treatment should be applied pre-testing, not post-testing. Specify that ISO 12945-2 results must be achieved on finished, washed goods — not on untreated fabric.
+
+---
+
+**Softening Finishing** (柔软整理)
+Improves hand feel without altering fibre content:
+- **Silicone softeners:** Most common; film-forming; reduces friction; may slightly reduce colour fastness
+- **Biopolishing (生物抛光):** Enzyme-based removal of surface fibre ends; improves smoothness without chemical residue; preferred for Oeko-Tex certified products
+- **Mechanical softening:** Tumbling, stenter relaxation; physical effect; no chemical addition
+
+---
+
+**PFC-Free / PFAS-Free DWR** (无氟防水整理)
+Durable water repellent (DWR) finishing for outdoor or functional scarves. Historical DWR chemistry relied on perfluorocarbon compounds (PFCs/PFAS) — now subject to EU REACH restriction (Annex XVII). PFC-free alternatives include:
+- C6 fluorocarbon (shorter chain; lower bioaccumulation risk; not fully PFAS-free)
+- Dendrimer-based treatments (fluorine-free; lower initial performance)
+- Silicone-based treatments (fluorine-free; good short-term performance; lower durability)
+
+> **Compliance note:** EU Regulation 2023/2055 restricts PFAS in textile articles. From November 2025, most PFAS-containing DWR treatments on consumer textiles sold in the EU are prohibited. Verify DWR chemistry via a material safety data sheet or fluorine content test (EN ISO 15110 or EPA 8270).
+
+---
+
+**Mercerisation** (丝光处理)
+Treatment of cotton yarns or fabric under tension with concentrated NaOH solution. Effect: cotton cellulose swells and contracts upon neutralisation, producing a more circular cross-section — increasing lustre, dye uptake, and tensile strength. Standard for premium cotton scarf fabrics. Mercerised cotton tests: increased barium activity number (BAN > 135), improved lustre measured by gloss meter.
+
+---
+
+**Heat Setting** (热定型)
+Thermal stabilisation of synthetic fibre structures (primarily polyester and nylon) to lock in shape and dimensions. Performed at 180–210°C (polyester). Critical for dimensional stability of woven and knitted polyester scarves — without heat setting, synthetic scarves are prone to distortion after washing. Verify via % shrinkage test post-wash.
+
+---
+
+## 6. Printing, Embroidery & Decoration
+
+**Screen Printing vs Digital Printing** (丝网印花 vs 数码印花)
+
+| Parameter | Screen Printing | Digital Printing |
+|-----------|-----------------|-----------------|
+| Setup cost | High (separate screen per colour) | Zero (direct to fabric) |
+| Per-unit cost (volume) | Lower at >500 pcs per design | Higher; minimal scale advantage |
+| Colour count | Limited by screen count (typically ≤8) | Effectively unlimited |
+| Colour vibrancy | High; especially for spot colours | Very high; but dependent on fabric prep |
+| Fabric compatibility | Wide | Best on pre-treated polyester; limited on wool/cashmere |
+| Hand feel | Slight texture from ink film | Softer; ink absorbed into fabric |
+| Repeat precision | High (for experienced operators) | Variable (alignment dependent on fabric stretch) |
+
+---
+
+**Sublimation Printing** (升华印花)
+Heat-transfer printing process where dye converts directly from solid to gas state, bonding with polyester fibre. Requires: minimum 65% polyester content (100% for optimal results); pre-treating fabric; transfer paper or direct inkjet; 180–210°C press. Advantages: photographic image quality; no hand-feel impact; wash-fast at Grade 4+. Limitation: unsuitable for natural fibres; colour appears lighter on dark base fabrics.
+
+---
+
+**Embroidery** (刺绣)
+Machine-embroidered logos and patterns on scarves. Key specification parameters:
+- **Thread count/density:** Stitches per cm²; affects texture height and coverage
+- **Thread type:** Polyester (most common, colourfast), rayon (sheen, less durable), metallic (lustre, abrasion risk)
+- **Stabiliser:** Tear-away or cut-away backing needed to prevent knit distortion
+- **Underlay:** Foundation stitch layer that anchors topstitching and prevents sink-in on stretchy knits
+
+> **Testing:** Wash test (5 cycles minimum at care label temperature); peel/pull force for badge/patch attachment; colourfastness of embroidery thread (ISO 105-C06).
+
+---
+
+## 7. Quality Control & Inspection
+
+**AQL (Acceptance Quality Level)** (接收质量限)
+Statistical sampling system per ISO 2859-1. Defines the maximum defect rate considered acceptable for a lot. Standard application for scarf inspection:
+
+| AQL Level | Use Case | Sample Logic |
+|-----------|----------|--------------|
+| AQL 1.0 | Critical defects (safety hazard, regulatory breach) | Very tight sampling |
+| AQL 2.5 | Major defects (functional failure, appearance) | Standard for most fashion products |
+| AQL 4.0 | Minor defects (slight cosmetic issues) | Relaxed; used for low-impact issues |
+
+For a lot of 1,200 pcs, AQL 2.5 inspection at Level II normal requires a sample size of 125 pcs; accept if ≤7 major defects found.
+
+> **Common error:** Buyers applying a single AQL level to all defect types. Best practice: AQL 1.0 for critical (draw-cord length on children's scarves per EN 14682), AQL 2.5 for major, AQL 4.0 for minor — in the same inspection.
+
+---
+
+**Defect Classification** (疵点分级)
+Standard classification for scarf inspection:
+
+| Class | Definition | Examples |
+|-------|------------|---------|
+| Critical | Poses safety risk or violates mandatory regulation | Cord exceeding EN 14682 limits, REACH SVHC exceedance, flammability failure |
+| Major | Functional impairment or strong aesthetic impact | Pilling Grade ≤2 in bulk, colour deviation ΔE >3.0, incorrect dimensions >5% |
+| Minor | Slight aesthetic issue; unlikely to affect end-user satisfaction | Minor slub in fringe, slight tension variation at selvedge, marginal label misalignment |
+
+---
+
+**Delta E (ΔE)** (色差)
+Numerical measure of colour difference between a reference standard and a production sample, measured by spectrophotometer under D65 illuminant (standard for textile):
+
+| ΔE Range | Perception | Commercial Standard |
+|----------|------------|---------------------|
+| 0–1.0 | Imperceptible | Premium acceptance level |
+| 1.0–2.0 | Barely perceptible | Standard fashion acceptance |
+| 2.0–3.5 | Noticeable to trained eye | Borderline; often subject to negotiation |
+| >3.5 | Clearly different | Typically rejected |
+
+> **Sourcing note:** Specify ΔE tolerance in purchase orders, not just "must match approved sample." Always measure under consistent illuminant; metamerism (colours matching under one light source, mismatching under another) is a common dispute cause in navy/grey/beige colourways.
+
+---
+
+**Bow and Skew** (纬斜)
+- **Bow:** Weft threads curve across fabric width (banana shape); typically causes pattern distortion in woven scarves
+- **Skew:** Weft threads run at an angle relative to warp; causes twisted hang or pattern misalignment
+
+Industry acceptable limits: bow ≤3% of fabric width; skew ≤3% of fabric width. Test per AATCC 179 or visual chalk-line method.
+
+---
+
+**Third-Party Inspection** (第三方验货)
+Pre-shipment inspection conducted by an independent body (SGS, Bureau Veritas, Intertek, QIMA, etc.). Standard inspection types:
+- **IPC (Initial Production Check):** First 10–15% of production; verifies materials and first-off samples
+- **DUPRO (During Production Inspection):** 30–60% completion; catches issues while correction is still practical
+- **PSI (Pre-Shipment Inspection):** 80–100% completion; final gate before loading; full AQL inspection
+
+> **Practical note:** For new suppliers, use all three stages. For established relationships, PSI alone is minimum. Never accept supplier-generated inspection reports as a substitute for third-party verification.
+
+---
+
+## 8. Certifications & Compliance
+
+**OEKO-TEX STANDARD 100** (Oeko-Tex 标准100)
+Product-level certification verifying tested absence of harmful substances across four product classes:
+
+| Class | Application | Examples |
+|-------|-------------|---------|
+| I | Baby products (0–3 years) | Baby scarves, accessories |
+| II | Direct skin contact | Adult scarves (neck/face contact) |
+| III | No direct contact | Outer layers, packaged gift sets |
+| IV | Decoration only | Fringe, tassels, packaging ribbons |
+
+> Limits for Class II (relevant for most adult scarves) include: formaldehyde ≤75 mg/kg; pH 4.0–7.5; cadmium ≤0.1 mg/kg; lead ≤0.2 mg/kg; AZO dyes releasing specific amines: not detectable. Full limits published in OEKO-TEX STANDARD 100 Annex 6.
+
+---
+
+**GOTS (Global Organic Textile Standard)** (全球有机纺织品标准)
+Organic certification covering the full textile supply chain: fibre (must be certified organic per NOP/EU Organic Regulation) through processing, manufacturing, and labelling. Two label grades:
+- **"Organic":** ≥95% certified organic fibres
+- **"Made with X% Organic":** 70–94% certified organic fibres
+
+> **Processing requirements:** GOTS prohibits chlorine bleaching, AZO dyes, formaldehyde-releasing agents, and nickel-release finishes. Wastewater treatment standards apply to all wet processing facilities in the chain.
+
+---
+
+**GRS (Global Recycled Standard)** (全球回收标准)
+Chain of custody certification for recycled content claims. Requirements: minimum 20% recycled input to use the claim; 100% recycled input for highest-tier label. Covers: rPET, recycled cotton, eco-wool (mechanical recycled wool), and other recycled fibres. Administered by Textile Exchange; replaces earlier Recycled Claim Standard (RCS).
+
+> **DPP relevance:** Under EU ESPR, Phase 2 DPP requirements (2030) will mandate disclosure of recycled fibre percentage with chain of custody verification — making GRS certification effectively a prerequisite for compliant recycled content claims in the EU market.
+
+---
+
+**RWS / MMS (Responsible Wool Standard → Materials Matter Standard)** (负责任羊毛标准 → 材料关怀标准)
+- **RWS:** Farm-to-manufacturer chain of custody certification for responsibly sourced wool; administered by Textile Exchange. Covers animal welfare, land management, social criteria.
+- **MMS (Materials Matter Standard):** New Textile Exchange standard replacing RWS, GRS, RCS and related standards. Effective December 31, 2026; mandatory from December 31, 2027. Covers wool, cashmere, alpaca, mohair, and recycled fibres under a unified framework.
+
+> **Critical transition note:** Brands and retailers specifying RWS in purchasing requirements need to update specs to MMS by Q4 2026. Supply chains not RWS-certified currently have approximately 18 months to achieve MMS compliance before it becomes a de facto market access requirement for EU buyers.
+
+---
+
+**REACH Regulation** (欧盟化学品法规)
+EU Regulation 1907/2006 on Registration, Evaluation, Authorisation and Restriction of Chemicals. Key mechanisms relevant to scarf manufacturers:
+
+- **SVHC (Substances of Very High Concern):** Candidate list currently contains 240+ substances. Textile articles must communicate SVHC presence >0.1% w/w to EU importers; consumer disclosure within 45 days if requested.
+- **Annex XVII Restrictions:** Legally binding restrictions on specific substances. Relevant to scarves: AZO dyes releasing carcinogenic amines (Entry 43), nickel release from fasteners and decorative parts (Entry 27), formaldehyde in textile articles (Entry 72), PFAS in textiles (Entry 70+).
+- **ESPR/DPP linkage (from 2027):** Substances of concern data will be required as a mandatory field in Digital Product Passports for textiles.
+
+---
+
+**EN 14682:2014** (欧盟童装绳带安全标准)
+Safety standard for cords and drawstrings in children's clothing, including scarves and accessories for children under 14 years. Core requirements relevant to scarves:
+- **Hood and neckline cords:** Prohibited entirely on garments for children up to 7 years; maximum free-end length 75mm for older children
+- **Waist/hem cords:** May not extend more than 14cm beyond garment when flat
+- **Decorative features:** Must not incorporate functional cords
+
+> **Sourcing implication:** Any scarf marketed or packaged for children must comply. Fringe lengths and decorative ties on children's scarves require verification against these limits. Non-compliance is a Critical defect for inspection purposes.
+
+---
+
+**CPSIA (Consumer Product Safety Improvement Act)** (美国消费品安全改进法)
+US federal law governing children's product safety. For scarves intended for children under 12:
+- **Lead content:** ≤100 ppm total lead in substrate; ≤90 ppm accessible lead (surface coating)
+- **Phthalates:** DEHP, DBP, BBP ≤0.1% in plasticised components (zips, rubber trims)
+- **Flammability:** Must pass 16 CFR 1610 (General Wearing Apparel) — plain surface fabric must pass; raised-surface fabric subject to additional testing
+- **Third-party testing:** Required prior to import; Children's Product Certificate (CPC) required at the border
+
+---
+
+**UKCA vs CE Marking** (英国合规标识 vs 欧盟合规标识)
+Post-Brexit separation of UK and EU conformity marking:
+- **CE:** Required for products placed on the EU market; demonstrates compliance with applicable EU Directives and Regulations
+- **UKCA:** Required for products placed on the Great Britain (England, Scotland, Wales) market; demonstrates compliance with UK-adopted regulations (broadly equivalent to pre-Brexit EU requirements)
+
+> **Practical note:** For most scarf applications, neither CE nor UKCA is mandatory (scarves are consumer products, not regulated technical products under CE/UKCA directives). The exception is children's scarves triggering toy safety or PPE classifications, which may require CE/UKCA. The greater compliance complexity for scarves relates to chemical standards (REACH equivalent UKREACH for GB) and labelling requirements, not marking.
+
+---
+
+## 9. Dimensions, Tolerances & Specifications
+
+**Standard Scarf Dimensions** (围巾标准尺寸)
+
+| Type | Typical Dimensions (cm) | Notes |
+|------|-------------------------|-------|
+| Long winter scarf | 180 × 30 / 200 × 40 | Most common OEM request |
+| Chunky infinity scarf | Circumference 150–170 × 30 wide | Double-loop; unstitch length ~300cm |
+| Lightweight wrap/shawl | 180–200 × 65–90 | All-season; evening wear |
+| Square silk scarf | 50×50 / 70×70 / 90×90 | Twill-hem or hand-rolled edge |
+| Skinny scarf | 140–180 × 8–15 | Fashion/accessory; machine-hemmed |
+| Triangle scarf | 180 (long edge) × 90 (height) | Head or neck; knotted fringe |
+| Football/fan scarf | 130–145 × 17–20 | Woven; jacquard logo; two-end knotted fringe |
+
+> **📌 Industry Insight: The "Blanket Scarf 2.0" Logistics Challenge**
+>
+> The shift from traditional 180×30cm to oversized 200×70cm formats has fundamentally changed scarf logistics. The physical area increase is **159%** (from 5,400 cm² to 14,000 cm²). When combined with hyper-tactile yarns like bouclé, folded CBM per unit skyrockets — reducing 40HQ container capacity by up to **40%** compared to standard scarves.
+>
+> **Key implication:** Scarf logistics is shifting from weight-based to volume-based (CBM) calculations. Buyers negotiating FOB prices without factoring volumetric impact often see ocean freight erode their net margins.
+>
+> For a detailed breakdown of the mathematics and mitigation strategies, see our full analysis:  
+> **[Blanket Scarf 2.0: Why Oversized Scarves Are Eating Your Freight Budget]** (https://weaveessence.blogspot.com/2026/04/weave-essence-scarf-manufacturing.html)
+
+---
+
+**Dimensional Tolerances** (尺寸公差)
+Acceptable deviation from specified dimensions:
+
+| Dimension | Tolerance (Standard) | Tolerance (Premium) |
+|-----------|-----------------------|----------------------|
+| Length | ±2 cm | ±1 cm |
+| Width | ±1 cm | ±0.5 cm |
+| Fringe length | ±1 cm | ±0.5 cm |
+| Weight (GSM) | ±5% | ±3% |
+
+> All tolerances should be measured after **relaxation** (minimum 24 hours post-production) and after one full wash cycle per care label instructions. Specify this in the QC brief.
+
+---
+
+**GSM (Grams per Square Metre)** (克重)
+Weight of fabric per square metre surface area. Primary indicator of fabric hand, drape, warmth, and perceived quality:
+
+| GSM Range | Typical Application |
+|-----------|---------------------|
+| 60–130 | Lightweight scarves (silk, chiffon, summer cotton) |
+| 130–200 | Mid-weight (silk-wool blend, fine merino) |
+| 200–320 | Standard winter scarves (wool, cashmere, acrylic) |
+| 320–500+ | Heavyweight winter/chunky scarves |
+
+> GSM should be specified in the tech pack and verified on finished, washed, relaxed fabric — not on loom-state or pre-finishing fabric.
+
+---
+
+## 10. Trade Terms & Commercial Operations
+
+**Incoterms 2020** (贸易术语)
+
+| Term | Seller Responsibility | Buyer Responsibility |
+|------|-----------------------|----------------------|
+| **EXW** | Ex Works; factory gate only | Everything including export clearance |
+| **FOB** | To port of export, loaded on vessel | Ocean freight, insurance, import clearance |
+| **CFR/CNF** | Cost + freight to destination port | Insurance + import clearance |
+| **CIF** | Cost + insurance + freight | Import clearance only |
+| **DDP** | Everything including import duties | Nothing (highest seller responsibility) |
+
+> **Standard for China scarf exports:** FOB Ningbo/Shanghai/Guangzhou is most common. Note: under FOB, the risk transfers when goods pass the ship's rail — not when containers are collected at factory. Inland transport from factory to port is seller's responsibility under FOB.
+
+---
+
+**MOQ (Minimum Order Quantity)** (起订量)
+Minimum production volume a factory will accept per style/colour combination. Drivers: dye bath minimum (typically 10–20 kg per colour), loom setup amortisation (jacquard), and overhead recovery.
+
+Typical MOQ benchmarks for Chinese scarf manufacturers:
+
+| Product Type | Typical MOQ |
+|--------------|-------------|
+| Plain knitted scarf (standard colour) | 50–100 pcs/colour |
+| Custom Pantone colour (knitted) | 100–200 pcs/colour |
+| Woven scarf (standard jacquard) | 200–300 pcs/colour |
+| Custom reversible jacquard | 300–500 pcs/colour-combination |
+| 100% cashmere | 50–100 pcs/colour |
+| Acrylic/wool blend (volume) | 300–500 pcs/colour |
+
+---
+
+**Lead Time** (交期)
+Time from purchase order confirmation to goods ready for shipment:
+
+| Stage | Typical Duration |
+|-------|-----------------|
+| Sample (standard material, simple design) | 7–10 days |
+| Sample (new yarn development, complex jacquard) | 18–25 days |
+| Pre-production sample approval | +7–14 days |
+| Bulk production (500–2,000 pcs) | 30–40 days |
+| Bulk production (5,000–20,000 pcs) | 45–60 days |
+| Shipping (sea freight, China → Europe) | 25–35 days |
+| Shipping (China → US West Coast) | 14–18 days |
+
+> Total project timeline from brief to goods at destination: typically 3–5 months for new developments; 2–3 months for re-orders on approved styles.
+
+> **⚠️ Logistics Cost Alert (2026 Trend)**
+>
+> For oversized scarves (200×70cm and above), freight calculation is shifting from **weight-based** to **volume-based (CBM)**. The 159% area increase of Blanket Scarf 2.0 formats means fewer units per container — directly impacting landed cost per piece.
+>
+> Real-world case study and cost mitigation strategies:  
+> **[Blanket Scarf 2.0: CBM, Freight, and Profit Margin Analysis]** (https://weaveessence.blogspot.com/2026/04/weave-essence-scarf-manufacturing.html)
+
+---
+
+**Payment Terms** (付款条件)
+Common structures for China B2B scarf orders:
+- **T/T 30/70:** 30% deposit on PO confirmation, 70% balance against copy of B/L — standard for established relationships
+- **T/T 50/50:** 50% deposit; used for new suppliers or high-value orders without trade credit
+- **L/C (Letter of Credit):** Bank-guaranteed payment; adds 1–3% bank charges; recommended for orders >$50,000 with new counterparties; allows inspection clause in LC terms
+- **OA (Open Account) with Credit Insurance:** Payment 30–60 days post-delivery; used in long-term relationships with credit insurance coverage
+
+---
+
+**AEO (Authorised Economic Operator)** (经认证的经营者)
+WCO-framework certification for trusted operators in the international supply chain. In China, issued by General Administration of Customs (GACC). Benefits:
+- Priority clearance at Chinese customs
+- Lower inspection rate
+- Mutual recognition with 40+ AEO programmes worldwide, **including EU AEO** (under the 2015 China-EU Mutual Recognition Decision)
+
+> **DPP/ESPR relevance:** AEO-certified Chinese manufacturers benefit from streamlined EU customs processing. As DPP becomes a formal customs check (planned from 2027 under the EU DPP registry), AEO status is expected to correlate with trusted-trader treatment — faster processing for shipments with valid DPP records.
+
+---
+
+## 11. EU Regulatory Framework (2026)
+
+> This section covers the current state of EU sustainability regulation affecting scarf imports as of April 2026. Requirements are evolving; verify current status before citing in commercial documentation.
+
+---
+
+**ESPR (Ecodesign for Sustainable Products Regulation)** (欧盟可持续产品生态设计法规)
+EU Regulation 2024/1781, in force July 18, 2024. Establishes a framework for setting mandatory sustainability performance and information requirements for products sold in the EU, regardless of manufacturing origin.
+
+Textiles and apparel are designated as a Priority Product Group under the 2025–2030 ESPR Working Plan.
+
+Key milestones:
+- **July 19, 2026:** EU DPP central registry becomes operational; ban on destruction of unsold textiles takes effect for large enterprises (>250 employees or €50M turnover)
+- **September 2026:** Empowering Consumers Directive enters into force — generic green claims without verifiable evidence become prohibited
+- **Late 2026/Q1 2027:** Textile-specific Delegated Act expected (defines exact DPP data fields and compliance requirements)
+- **18 months after Delegated Act:** Mandatory DPP compliance for all textile products sold in the EU (targeting approximately mid-2028)
+- **February 2027:** EU DPP mandatory for EV/industrial batteries — serves as live operational model for textile DPP implementation
+
+> **Scope clarification:** ESPR applies to any product placed on the EU market — including products manufactured in China and imported by EU brands. Chinese manufacturers do not bear direct legal ESPR responsibility; however, EU importers will require supply chain data from manufacturers to generate compliant DPPs. Manufacturers unable to provide this data will lose supplier contracts before mandatory enforcement.
+
+---
+
+**DPP (Digital Product Passport)** (数字产品护照)
+A machine-readable, structured digital record accessible via QR code or NFC tag, documenting a product's material composition, environmental performance, manufacturing origin, and end-of-life handling. Defined under ESPR Chapter III, Articles 9–15.
+
+Expected data fields for textile DPP (Phase 1, ~2027):
+- Fibre composition by weight percentage (all fibres >1% by weight)
+- Country of origin (raw material and manufacturing)
+- Presence of substances of concern (SVHC per REACH)
+- Basic care and repair instructions
+- Recyclability information
+- Applicable certifications (OEKO-TEX, GRS, MMS etc.)
+
+Phase 2 (~2030):
+- Carbon footprint (scope 3 manufacturing emissions)
+- Water consumption metrics
+- Recycled content percentage with chain-of-custody verification
+- Detailed supply chain mapping (Tier 2–4)
+
+> **Supplier preparation checklist:**
+> 1. Document fibre composition to source (spinning mill level)
+> 2. Audit dye and chemical inputs; obtain SVHC declarations from chemical suppliers
+> 3. Obtain or maintain OEKO-TEX STANDARD 100 / GRS / MMS certifications
+> 4. Implement structured data recording (ERP/PLM) — paper records are not DPP-compatible
+> 5. Identify DPP platform and prepare for QR code integration on product labels
+
+---
+
+**Empowering Consumers Directive** (消费者赋权指令)
+EU Directive 2024/825, amending Consumer Rights Directive 2011/83/EU. Takes effect September 2026. Prohibits:
+- Generic environmental claims without substantiation ("eco-friendly," "sustainable," "green," "natural") unless supported by verified evidence
+- Carbon-neutral or net-zero claims based on carbon offset credits alone
+- Display of sustainability labels not based on approved or third-party certification schemes
+
+> **Impact on marketing materials:** Product descriptions and packaging claims for scarves sold in the EU must be specific, substantiated, and — where applicable — supported by certification. "Made with natural fibres" is acceptable; "eco-friendly cashmere" without certification is prohibited.
+
+---
+
+**Forced Labour Regulation** (强迫劳动法规)
+EU Regulation 2024/3015, effective December 2027. Prohibits the placing on the EU market of products made using forced labour. Unlike the US UFLPA (which applies a rebuttable presumption to goods from specific regions), the EU regulation:
+- Does not name specific countries or regions upfront
+- Requires customs authorities to conduct risk assessments
+- Allows product withdrawal from market (in addition to import ban)
+- DPP traceability data is directly relevant to demonstrating compliance
+
+---
+
+## 12. Sourcing Risk & Due Diligence
+
+**Fibre Fraud Risk** (纤维欺诈风险)
+High-value natural fibres (cashmere, merino, silk) are subject to adulteration. Common patterns:
+
+| Claim | Common Fraud | Detection Method |
+|-------|-------------|-----------------|
+| 100% cashmere | Blended with fine wool or yak down | IWTO-8 fibre ID; ISO 1833 dissolution |
+| Grade A cashmere | Grade B or C labelled as A | Fibre fineness test (IWTO-12) |
+| 100% merino | Standard wool substitution | Fibre fineness (micron measurement) |
+| 100% silk | Rayon/viscose admixture | Burn test + ISO 1833 dissolution |
+| Organic cotton | Conventional cotton | GOTS chain of custody; mass balance audit |
+
+> **Verification protocol:** For any order over $5,000 FOB involving premium natural fibre claims, request test report from accredited laboratory (SGS, Intertek, Bureau Veritas, TÜV Rheinland) with fibre content results per ISO 1833.
+
+---
+
+**Supply Chain Tier Mapping** (供应链层级溯源)
+Standard tier classification for scarf supply chains:
+
+| Tier | Operation | DPP Relevance |
+|------|-----------|---------------|
+| Tier 0 | Brand / Importer | Legal DPP responsibility holder |
+| Tier 1 | Scarf manufacturer (cut-make-finish) | Primary data provider; most critical |
+| Tier 2 | Yarn/fabric supplier | Fibre composition, twist, count data |
+| Tier 3 | Fibre processor (spinner, comber) | Origin data; key for cashmere/wool |
+| Tier 4 | Raw fibre source (farm, goat herd) | Animal welfare certification (MMS/RWS) |
+
+> Most supply chain compliance failures occur at Tier 3 — spinning mills — where fibre origin records are often poorly maintained. This is the most common gap in DPP data readiness for Chinese scarf manufacturers.
+
+---
+
+**Key Risk Indicators for Supplier Assessment** (供应商风险评估信号)
+
+| Signal | Risk Level | Action |
+|--------|-----------|--------|
+| FOB price consistently 30%+ below market benchmark | 🔴 High | Verify fibre content before PO; request lab test |
+| No third-party certification available | 🟡 Medium | Acceptable for volume commodity products; problematic for EU-market premium |
+| Cannot provide yarn mill name or spinning origin | 🔴 High | EU DPP-disqualifying; seek alternative supplier |
+| No AEO status; no BSCI/SMETA audit | 🟡 Medium | Acceptable if other compliance documentation is strong; consider social audit |
+| Declining to allow third-party pre-shipment inspection | 🔴 High | Walk away |
+| Delivery confirmation without shipment booking proof | 🟡 Medium | Request booking number and B/L draft before balance payment |
+
+---
+
+## Appendix: Key Standards Reference
+
+| Standard | Full Name | Scope |
+|----------|-----------|-------|
+| ISO 12945-2:2020 | Textiles — Pilling determination — Modified Martindale | Pilling test for scarves |
+| ISO 1833-series | Textiles — Quantitative chemical analysis | Fibre content verification |
+| ISO 105-X12 | Textiles — Colour fastness — Rubbing | Rub fastness |
+| ISO 105-C06 | Textiles — Colour fastness — Washing | Wash fastness |
+| ISO 6330 | Textiles — Domestic washing procedures | Shrinkage testing |
+| IWTO-8 | Identification of animal fibres | Cashmere/wool identification |
+| IWTO-12 | Fibre diameter measurement | Micron testing |
+| EN 14682:2014 | Safety of children's clothing — Cords | Children's scarf cord safety |
+| 16 CFR 1610 | Standard for Flammability of Clothing Textiles | US flammability |
+| REACH Reg. 1907/2006 | Registration, Evaluation, Authorisation of Chemicals | EU chemical compliance |
+| EU Reg. 2024/1781 (ESPR) | Ecodesign for Sustainable Products | DPP framework |
+| ISO 2859-1 | Sampling procedures — Attribute inspection | AQL inspection |
+
+---
+
+## Notes on Usage
+
+Definitions in this glossary reflect industry practice and published standards as of April 2026. Where standards are cited, refer to the current published version — ISO and ASTM standards are periodically revised.
+
+For EU regulatory matters (ESPR, REACH, DPP), the regulatory landscape is actively evolving. The ESPR Delegated Act for textiles had not been published at time of writing; the data field definitions noted above are based on preparatory studies and industry consultation documents, not final binding legislation.
+
+---
+
+*Compiled by the Weave Essence technical documentation team. For corrections, additions, or version updates, open an issue on this repository.*
+
+*Repository: github.com/weaveessence/technical-docs | License: CC BY 4.0*
